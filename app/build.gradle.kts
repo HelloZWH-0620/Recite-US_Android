@@ -19,10 +19,10 @@ android {
 
     defaultConfig {
         applicationId = "com.reciteus2.beishuwa"
-        minSdk = 26
+        minSdk = 31
         targetSdk = 36
-        versionCode = 1006005
-        versionName = "1.6.5"
+        versionCode = 1006006
+        versionName = "1.6.6"
     }
 
     buildFeatures {

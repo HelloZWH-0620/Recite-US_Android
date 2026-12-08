@@ -217,7 +217,7 @@ fun ProfileScreen() {
                         )
                         Spacer(Modifier.height(2.dp))
                         Text(
-                            text = "背书哇 1.6.5",
+                            text = "背书哇 1.6.6",
                             fontSize = 13.sp,
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                         )
@@ -312,7 +312,7 @@ fun ProfileScreen() {
                 ) {
                     AboutRow("软件名称", "背书哇")
                     AboutDivider()
-                    AboutRow("版本号", "1.6.5 · 2026-11-23")
+                    AboutRow("版本号", "1.6.6 · 2026-12-08")
                     AboutDivider()
                     AboutRow("作者", "@喔糖圆鼠")
                     AboutDivider()

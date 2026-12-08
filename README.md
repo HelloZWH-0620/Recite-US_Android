@@ -5,8 +5,8 @@
 # <img src="app/src/main/icon/ReciteUS2.ico" height="28" width="28"/> 背书哇（Android）
 
 [![Stars](https://img.shields.io/github/stars/HelloZWH-0620/Recite-US_Android?label=Stars)](https://github.com/HelloZWH-0620/Recite-US_Android)
-[![版本](https://img.shields.io/badge/版本-1.6.4-orange?style=flat-square)](https://github.com/HelloZWH-0620/Recite-US_Android/releases)
-![Android 版本](https://img.shields.io/badge/Android-8.0%2B-3ddc84?style=flat-square&logo=android)
+[![版本](https://img.shields.io/badge/版本-1.6.6-orange?style=flat-square)](https://github.com/HelloZWH-0620/Recite-US_Android/releases)
+![Android 版本](https://img.shields.io/badge/Android-12%2B-3ddc84?style=flat-square&logo=android)
 ![Kotlin](https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7f52ff?style=flat-square&logo=kotlin)
 ![设计规范](https://img.shields.io/badge/设计规范-Mochi_%2B_Material_3-0052cc?style=flat-square)
 
@@ -64,7 +64,7 @@
 
 **首先，请确保您的设备满足以下要求：**
 
-- Android 16 或更高版本的手机
+- Android 12 或更高版本的手机
 - 推荐 Android 16 及以上以获得完整的原生媒体通知体验
 
 可以在以下渠道下载到本应用：
@@ -82,7 +82,7 @@
 
 ## 开发
 
-本项目使用 Kotlin + Jetpack Compose 开发，界面同时使用 Material 3 与 [mochi-compose](https://github.com/feice11/mochi-compose) 设计系统，minSdk 26、targetSdk 36。
+本项目使用 Kotlin + Jetpack Compose 开发，界面同时使用 Material 3 与 [mochi-compose](https://github.com/feice11/mochi-compose) 设计系统，minSdk 31、targetSdk 36。
 
 在本地编译应用：
 
